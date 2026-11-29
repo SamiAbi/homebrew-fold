@@ -1,6 +1,6 @@
 cask "fold" do
-  version "2.12.0"
-  sha256 "2aa4c260351ff1c8009ba8ab850b4b936a89dca485a4efc04740e974d53a502d"
+  version "2.12.1"
+  sha256 "1ad4f53550580f6158ab0ad803b8de3959983ba50b3e6bd250b55f21e1f82e94"
 
   url "https://github.com/SamiAbi/fold-dist/releases/download/v#{version}/Fold.dmg"
   name "Fold"
